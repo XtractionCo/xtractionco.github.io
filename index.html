@@ -8,6 +8,8 @@
 <meta property="og:title" content="Xtraction — poker tracker pro Fortunu a Synottip">
 <meta property="og:description" content="Importuj handy, sleduj 60+ statistik a hraj s živým HUDem. Windows a macOS.">
 <meta property="og:image" content="assets/hero-hud.jpg">
+<link rel="alternate" hreflang="cs" href="https://xtractionco.github.io/">
+<link rel="alternate" hreflang="en" href="https://xtractionco.github.io/en/">
 <meta name="theme-color" content="#0d1210">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,7 +55,9 @@ section{padding:120px 0;position:relative}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;letter-spacing:-.02em}
 .logo svg{width:26px;height:26px}
-.nav-links{display:flex;gap:32px;font-size:14px;color:var(--muted)}
+.nav-links{display:flex;gap:32px;margin:0 auto;font-size:14px;color:var(--muted)}
+.lang{color:var(--muted);font-size:14px;margin:0 20px 0 auto}
+.lang:hover{color:var(--fg)}
 .nav-links a:hover{color:var(--fg)}
 .nav .btn{height:38px;padding:0 16px;font-size:14px;border-radius:10px}
 
@@ -246,6 +250,7 @@ footer a:hover{color:var(--fg)}
       <a href="#cenik">Ceník</a>
       <a href="#faq">FAQ</a>
     </nav>
+    <a href="en/" class="lang" lang="en" hreflang="en">English</a>
     <a href="#stahnout" class="btn btn-primary"><svg><use href="#dl"/></svg>Stáhnout</a>
   </div>
 </header>
